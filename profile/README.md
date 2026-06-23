@@ -1,3 +1,161 @@
-<img width="2172" height="724" alt="OneStop" src="https://github.com/user-attachments/assets/e069f02a-3d41-4c90-9448-6fc85cf25196" />
 
-# 📦 OneStop
+<img width="1536" height="1024" alt="onestop" src="https://github.com/user-attachments/assets/39de7d0a-5499-4d4d-b7e3-4ac6eb677989" />
+
+# 🛒 OneStop
+
+> 쿠팡형 커머스와 판매자 입점형 마켓플레이스를 결합한 하이브리드 이커머스 플랫폼
+> 대규모 트래픽 환경에서의 데이터 정합성 보장, 비동기 이벤트 처리, AI 기반 쇼핑 경험 제공을 목표로 개발한 프로젝트입니다.
+
+---
+
+## 🎯 프로젝트 소개
+
+OneStop은 일반 이커머스와 오픈 마켓플레이스를 하나의 플랫폼으로 통합한 서비스입니다.
+단순 CRUD 구현을 넘어 실제 운영 환경을 가정하여 다음과 같은 기술적 과제를 해결하는 데 집중했습니다.
+
+* Redis 기반 동시성 제어
+* Kafka 기반 비동기 이벤트 처리
+* Transactional Outbox 패턴 적용
+* AI Shopping Assistant
+* AI 리뷰 요약
+* SSE 실시간 알림
+* Scheduler 기반 자동화 처리
+* 부하 테스트 및 성능 최적화
+
+---
+
+## 🧩 핵심 구현 포인트
+
+### 1️⃣ Kafka + Transactional Outbox
+
+* Outbox 패턴 기반 이벤트 발행
+* Kafka 비동기 메시징 적용
+* 이벤트 유실 방지
+* 주문 · 결제 · 배송 · 포인트 이벤트 처리
+
+---
+
+### 2️⃣ 동시성 제어
+
+* Redis Distributed Lock
+* Pessimistic Lock
+* Optimistic Lock
+
+비즈니스 특성에 따라 적절한 동시성 제어 전략 적용
+
+---
+
+### 3️⃣ AI 서비스
+
+* Spring AI Tool Calling
+* AI 쇼핑 어시스턴트
+* AI 리뷰 요약
+* Structured Output 기반 응답 생성
+
+---
+
+### 4️⃣ 실시간 알림 및 자동화
+
+* Redis Pub/Sub + SSE
+* 주문 · 배송 · 쿠폰 · 포인트 실시간 알림
+* 구독 자동 갱신
+* 포인트 · 쿠폰 자동 만료 처리
+
+---
+
+## 🏗️ 아키텍처
+
+> 전체 시스템 아키텍처
+
+[이미지 넣기]
+
+---
+
+## 🔗 Repository
+
+| 구분 | 링크 |
+|------|------|
+| 📦 Backend | [one-stop-backend](https://github.com/one-stop-project/one-stop-backend.git) |
+| 🎨 Frontend | [one-stop-frontend](https://github.com/one-stop-project/one-stop-frontend.git) |
+| 📄 Docs | [one-stop-project-docs](https://github.com/one-stop-project/one-stop-project-docs.git) |
+
+---
+
+## 📅 프로젝트 기간
+
+2026.05.11 ~ 2026.06.24
+
+🔗 [프로젝트 마일스톤](https://github.com/one-stop-project/one-stop-project-docs/blob/7cac5d29869183aaeb21fea746115642dc93807d/documents/milestone/Milestone.md)
+
+---
+
+## 👥 팀원
+
+| 이름  | 역할               | GitHub   | Blog   |
+| --- | ---------------- | -------- | ------ |
+| 정은지 | 팀장 / DevOps / AI | [GitHub] | [Blog] |
+| 김예은 | 부팀장 / QA         | [GitHub] | [Blog] |
+| 임호진 | 백엔드 · 프론트엔드 개발   | [GitHub] | [Blog] |
+| 정지훈 | 백엔드 개발 / 테스트 총괄  | [GitHub] | [Blog] |
+| 이중현 | 백엔드 · 프론트엔드 개발   | [GitHub] | [Blog] |
+
+---
+
+## ⚙️ 기술 스택
+
+### Backend
+
+* Java 21
+* Spring Boot 3
+* Spring Security
+* JWT
+* Spring Data JPA
+* QueryDSL
+* Redis
+* Apache Kafka
+* Spring AI
+* Resilience4j
+
+### Frontend
+
+* React 18
+* TypeScript
+* Vite
+* TanStack Query
+* Zustand
+* Tailwind CSS
+
+### Infrastructure
+
+* AWS ECS Fargate
+* AWS S3
+* Docker
+* GitHub Actions
+
+### Monitoring & Testing
+
+* Prometheus
+* Grafana
+* K6
+
+---
+
+## 🧠 주요 기술 키워드
+
+`Spring Boot`
+`Redis`
+`Kafka`
+`Transactional Outbox`
+`Distributed Lock`
+`JWT`
+`QueryDSL`
+`Spring AI`
+`SSE`
+`Resilience4j`
+`AWS ECS`
+`Prometheus`
+`Grafana`
+`K6`
+`DDD`
+`Modular Monolith`
+
