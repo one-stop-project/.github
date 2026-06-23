@@ -105,16 +105,18 @@ OneStop은 일반 이커머스와 오픈 마켓플레이스를 하나의 플랫�
 
 ### Backend
 
-* Java 21
+* Java 17
 * Spring Boot 3
 * Spring Security
-* JWT
 * Spring Data JPA
 * QueryDSL
-* Redis
-* Apache Kafka
-* Spring AI
-* Resilience4j
+* Spring AI (Google Gemini OpenAI 호환)
+* Spring Batch
+* Spring Retry
+* Redisson (Redis 분산락)
+* Caffeine (로컬 캐시)
+* OAuth2 Client (Kakao 소셜 로그인)
+* Swagger / SpringDoc
 
 ### Frontend
 
@@ -125,37 +127,48 @@ OneStop은 일반 이커머스와 오픈 마켓플레이스를 하나의 플랫�
 * Zustand
 * Tailwind CSS
 
+## Database & Messaging
+
+* MySQL
+* Redis
+* Apache Kafka
+
 ### Infrastructure
 
-* AWS ECS Fargate
+* AWS EC2
 * AWS S3
+* Nginx (리버스 프록시, upstream 2서버)
 * Docker
 * GitHub Actions
 
-### Monitoring & Testing
+## Monitoring & Testing
 
+* K6
 * Prometheus
 * Grafana
-* K6
+
+## External API
+
+* Google Gemini (OpenAI 호환 엔드포인트)
+* Naver Shopping API (AI 더미 상품 데이터 시드)
+* Kakao OAuth2 (소셜 로그인)
 
 ---
 
-## 🧠 주요 기술 키워드
+# 🧠 핵심 기술 키워드
 
 `Spring Boot`
+`Spring Security`
+`JWT`
 `Redis`
 `Kafka`
+`QueryDSL`
 `Transactional Outbox`
 `Distributed Lock`
-`JWT`
-`QueryDSL`
-`Spring AI`
-`SSE`
 `Resilience4j`
-`AWS ECS`
-`Prometheus`
-`Grafana`
+`Spring AI`
+`AWS EC2`
+`Google Gemini`
 `K6`
 `DDD`
 `Modular Monolith`
-
