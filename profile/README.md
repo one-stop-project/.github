@@ -67,7 +67,8 @@ OneStop은 일반 이커머스와 오픈 마켓플레이스를 하나의 플랫�
 
 > 전체 시스템 아키텍처
 
-[이미지 넣기]
+<img width="1448" height="1086" alt="원스탑 시스템 아키텍처 단순화 버전 로고 추가(찐찐최종)" src="https://github.com/user-attachments/assets/16299e3f-fa8b-4965-af14-f527cad6793d" />
+
 
 ---
 
@@ -91,13 +92,15 @@ OneStop은 일반 이커머스와 오픈 마켓플레이스를 하나의 플랫�
 
 ## 👥 팀원
 
-| 이름  | 역할               | GitHub   | Blog   |
-| --- | ---------------- | -------- | ------ |
-| 정은지 | 팀장 / DevOps / AI | [GitHub] | [Blog] |
-| 김예은 | 부팀장 / QA         | [GitHub] | [Blog] |
-| 임호진 | 백엔드 · 프론트엔드 개발   | [GitHub] | [Blog] |
-| 정지훈 | 백엔드 개발 / 테스트 총괄  | [GitHub] | [Blog] |
-| 이중현 | 백엔드 · 프론트엔드 개발   | [GitHub] | [Blog] |
+## 👥 팀원
+
+| 이름 | 역할 | GitHub | Blog |
+|------|------|--------|------|
+| 정은지 | 팀장 / DevOps / AI | [eunjiom](https://github.com/eunjiom/) | [eunjiom.tistory.com](https://eunjiom.tistory.com/) |
+| 김예은 | 부팀장 / 문서 관리 / 백엔드 개발 | [rioloe](https://github.com/rioloe) | [velog.io/@rioluz](https://velog.io/@rioluz) |
+| 임호진 | 백엔드 · 프론트엔드 개발 | [Hojin-LIM1](https://github.com/Hojin-LIM1) | [Hojin-LIM1](https://github.com/Hojin-LIM1) |
+| 정지훈 | 백엔드 개발 / 테스트 | [doksakim7](https://github.com/doksakim7) | [velog.io/@jhsky3118](https://velog.io/@jhsky3118/posts) |
+| 이중현 | 백엔드 · 프론트엔드 개발 | [RootToApex](https://github.com/RootToApex) | [velog.io/@dlwndgus012](https://velog.io/@dlwndgus012/posts) |
 
 ---
 
